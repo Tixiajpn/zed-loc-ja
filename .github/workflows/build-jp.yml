@@ -1,0 +1,121 @@
+name: 日本語版 (Windows)
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      release:
+        description: "Releaseとして発行する？"
+        type: boolean
+        default: false
+      branch:
+        type: string
+        default: v1.30.2
+        description: "Zedのタグ/ブランチ名"
+
+env:
+  CARGO_TERM_COLOR: always
+
+jobs:
+  build-windows:
+    runs-on: windows-latest
+    strategy:
+      matrix:
+        backend: [vulkan]
+        include:
+          - backend: vulkan
+            artifact_name: zed-release
+            rustflags: ""
+
+    steps:
+      - name: Enable long paths in Git
+        run: |
+          git config --system core.longpaths true
+
+      - name: Enable long paths in Windows
+        shell: powershell
+        run: |
+          New-ItemProperty -Path "HKLM:\SYSTEM\CurrentControlSet\Control\FileSystem" `
+            -Name "LongPathsEnabled" -Value 1 -PropertyType DWORD -Force
+
+      - uses: actions/checkout@v4
+
+      - name: Setup Python 3.10
+        uses: actions/setup-python@v3
+        with:
+          python-version: "3.10"
+
+      - name: Sync zed source
+        uses: actions/checkout@v4
+        with:
+          repository: zed-industries/zed
+          ref: ${{ inputs.branch || 'v1.30.2' }}
+          path: zed
+
+      - name: Replace strings with Japanese
+        run: python3 replace.py ja/ja-JP.json
+
+      - name: Install rust nightly
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          toolchain: nightly
+          override: true
+          target: wasm32-wasip1
+
+      - name: Rust cache
+        uses: Swatinem/rust-cache@v2.7.3
+        with:
+          key: ${{ matrix.backend }}
+          workspaces: "zed -> target"
+
+      - name: Install PSToml module
+        shell: pwsh
+        run: Install-Module -Name PSToml -Scope CurrentUser -Force
+
+      - name: Setup rustflags
+        shell: pwsh
+        run: ./Parse-Rustflags.ps1 ${{ matrix.rustflags }}
+
+      - name: Build release
+        working-directory: zed
+        run: cargo build --release --jobs 4
+
+      - name: Archive build
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.artifact_name }}
+          path: zed/target/release/zed.exe
+
+  release:
+    if: ${{ inputs.release || github.event_name == 'push' }}
+    needs: [build-windows]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - name: Download release artifacts
+        uses: actions/download-artifact@v4
+        with:
+          path: artifacts
+
+      - name: Get the current date
+        id: date
+        run: echo "CURRENT_DATE=$(date +'%Y%m%d')" >> $GITHUB_ENV
+
+      - name: Create release zip
+        run: |
+          mkdir -p zed-release
+          mv artifacts/zed-release/zed.exe zed-release/
+          zip -r zed-windows-jp.zip zed-release/*
+
+      - name: Upload to GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          name: ${{ env.CURRENT_DATE }}
+          tag_name: ${{ env.CURRENT_DATE }}
+          draft: false
+          make_latest: true
+          files: |
+            zed-windows-jp.zip
