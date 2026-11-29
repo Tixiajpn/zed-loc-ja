@@ -995,7 +995,6 @@
   "tooltip {name}": "ツールチップ {name}",
   "tooltip {}": "ツールチップ {}",
   "tooltip a": "ツールチップ a",
-  "pending resolve gate": "保留中の解決ゲート",
   "tooltip b": "ツールチップ b",
   "painted popover bounds": "描画されたポップオーバーの境界",
   "entering the shown popover cancels the pending hint hover": "表示中のポップオーバーに入ると保留中のヒントホバーがキャンセルされる",
@@ -1480,7 +1479,6 @@
   "git cat-file process has no stdout": "git cat-file プロセスに標準出力がありません",
   "reset": "リセット",
   "Failed to reset:\\n{}": "リセットに失敗しました:\\n{}",
-  "checkout": "チェックアウト",
   "Failed to checkout files:\\n{}": "ファイルのチェックアウトに失敗しました:\\n{}",
   "failed to run git config --get commit.template": "git config --get commit.template の実行に失敗しました",
   "failed to read commit template {}: {}": "コミットテンプレート {} の読み取りに失敗しました: {}",
@@ -1544,7 +1542,6 @@
   "failed to create unstaged commit": "アンステージ済みコミットの作成に失敗しました",
   "failed to restore working directory from unstaged commit": "アンステージ状態のコミットからの作業ディレクトリ復元に失敗しました",
   "failed to restore index from staged commit": "ステージされたコミットからのインデックス復元に失敗しました",
-  "main": "メイン",
   "hook ": "フック ",
   "hooks": "フック",
   "hook": "フック",
@@ -1580,7 +1577,6 @@
   "seed": "シード",
   "clone": "クローン",
   "initial": "初期",
-  "feature": "機能",
   "origin": "オリジン",
   "base": "ベース",
   "staged\\n": "ステージ済み\\n",
@@ -1619,7 +1615,6 @@
   "failed to load root commit": "ルートコミットの読み込みに失敗しました",
   "repo": "リポジトリ",
   "upstream": "アップストリーム",
-  "scratch": "スクラッチ",
   "not a gitdir file\\n": "gitdir ファイルではありません\\n",
   "malformed .git file should be rejected": "不正な形式の .git ファイルは拒否される必要があります",
   "unexpected error: {error:#}": "予期しないエラー: {error:#}",
@@ -2083,7 +2078,6 @@
   "item": "項目"
  },
  "zed/crates/gpui/src/key_dispatch.rs": {
-  "Terminal": "ターミナル",
   "Workspace": "ワークスペース",
   "custom": "カスタム"
  },
@@ -2206,7 +2200,6 @@
   "Bedrock rejected model ID `{model_id}` in {region}: {msg}": "Bedrock が {model_id} のモデル ID `{region}` を拒否しました: {msg}",
   "Bedrock request was throttled": "Bedrock リクエストがスロットリングされました",
   "Bedrock service is temporarily unavailable": "Bedrock サービスが一時的に利用できません",
-  "model": "モデル",
   "city\\\":\\\"Boston\\\"}": "city:Boston}",
   "Plan continued": "プランを続行しました",
   "Plan": "プラン",
@@ -2457,7 +2450,6 @@
   "indexed ignored files should not be external": "インデックス済みの無視されたファイルは外部ファイルであってはなりません",
   "modified\\n": "変更済み\\n",
   "folded directory should be selected": "折りたたまれたディレクトリが選択されるべき",
-  "folded directory should retain its row": "折りたたまれたディレクトリはその行を保持するべき",
   "ancestor recreation should succeed": "親の再作成は成功する必要があります",
   "directory deletion should succeed": "ディレクトリの削除が成功する必要があります",
   "untitled content": "無題のコンテンツ",
@@ -3151,7 +3143,6 @@
   "open_local_project with create_new_window=true should open a new window": "create_new_window=true の open_local_project は新しいウィンドウを開くべき",
   "remote project group entry should exist": "リモートプロジェクトグループのエントリが存在する必要があります",
   "remote project group confirm should not create a local workspace": "リモートプロジェクトグループの確定でローカルワークスペースを作成してはいけません",
-  "group should span both folders before removal": "削除前はグループが両方のフォルダーにまたがる必要があります",
   "a worktree should exist": "ワークツリーが存在する必要がある",
   "the removed folder should no longer appear in any This Window group, got {groups_after:?}": "削除されたフォルダはどのThis Windowグループにも表示されなくなるべきですが、実際は {groups_after:?}"
  },
@@ -5138,8 +5129,7 @@
   "full": "完全"
  },
  "zed/crates/util/src/test.rs": {
-  "init": "初期化",
-  "main": "メイン"
+  "init": "初期化"
  },
  "zed/crates/util/src/util.rs": {
   "ubuntu 24.04": "Ubuntu 24.04",
