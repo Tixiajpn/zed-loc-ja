@@ -1,1 +1,44 @@
-aW1wb3J0IGpzb24KaW1wb3J0IHJlCmltcG9ydCBvcwppbXBvcnQgc3lzCgojIOajgOafpeaYr+WQpuacieWRveS7pOihjOWPguaVsAppZiBsZW4oc3lzLmFyZ3YpID4gMToKICAgIGpzb25fZmlsZV9wYXRoID0gc3lzLmFyZ3ZbMV0KICAgIHByaW50KGYnVXNpbmcgSlNPTiBmaWxlOiB7anNvbl9maWxlX3BhdGh9JykKZWxzZToKICAgICMg5a6a5LmJ5paH5Lu26Lev5b6E77yM6Ieq6KGM5L+u5pS56K+N5p2h5paH5Lu25ZCNCiAgICBqc29uX2ZpbGVfcGF0aCA9ICd6aC5qc29uJwoKbWlzc2luZ19maWxlcyA9IFtdCgojIOivu+WPlkpTT07mlofku7blhoXlrrkKd2l0aCBvcGVuKGpzb25fZmlsZV9wYXRoLCAncicsIGVuY29kaW5nPSd1dGYtOCcpIGFzIGpzb25fZmlsZToKICAgIGpzb25fZGF0YSA9IGpzb24ubG9hZChqc29uX2ZpbGUpCgojIOmBjeWOhkpTT07mlbDmja4KZm9yIGZpbGVfcGF0aCwgcmVwbGFjZW1lbnRzIGluIGpzb25fZGF0YS5pdGVtcygpOgogICAgaWYgbm90IG9zLnBhdGguZXhpc3RzKGZpbGVfcGF0aCk6CiAgICAgICAgbWlzc2luZ19maWxlcy5hcHBlbmQoZmlsZV9wYXRoKQogICAgICAgIGNvbnRpbnVlCgogICAgIyDor7vlj5bljp/lp4vmlofku7blhoXlrrkKICAgIHdpdGggb3BlbihmaWxlX3BhdGgsICdyJywgZW5jb2Rpbmc9J3V0Zi04JykgYXMgZmlsZToKICAgICAgICBjb250ZW50ID0gZmlsZS5yZWFkKCkKCiAgICAjIOabv+aNoumdnuepuuWAvAogICAgZm9yIG9yaWdpbmFsLCBuZXdfdmFsdWUgaW4gcmVwbGFjZW1lbnRzLml0ZW1zKCk6CiAgICAgICAgaWYgbmV3X3ZhbHVlOiAgIyDlpoLmnpzlgLzkuI3kuLrnqboKICAgICAgICAgICAgY29udGVudCA9IHJlLnN1YihyZicie3JlLmVzY2FwZShvcmlnaW5hbCl9IicsIGYnIntuZXdfdmFsdWV9IicsIGNvbnRlbnQpCgogICAgIyDlsIbkv67mlLnlkI7nmoTlhoXlrrnlhpnlm57mlofku7YKICAgIHdpdGggb3BlbihmaWxlX3BhdGgsICd3JywgZW5jb2Rpbmc9J3V0Zi04JykgYXMgZmlsZToKICAgICAgICBmaWxlLndyaXRlKGNvbnRlbnQpCgpwcmludCgnU3VjY2Vzc2Z1bGx5IHJlcGxhY2VkIHN0cmluZ3MgaW4gdGhlIG9yaWdpbmFsIGZpbGVzJykKCmlmIG1pc3NpbmdfZmlsZXM6CiAgICBwcmludCgnVGhlIGZvbGxvd2luZyBmaWxlcyB3ZXJlIG5vdCBmb3VuZDonKQogICAgZm9yIG1pc3NpbmdfZmlsZSBpbiBtaXNzaW5nX2ZpbGVzOgogICAgICAgIHByaW50KG1pc3NpbmdfZmlsZSkK
+import json
+import re
+import os
+import sys
+
+# 检查是否有命令行参数
+if len(sys.argv) > 1:
+    json_file_path = sys.argv[1]
+    print(f'Using JSON file: {json_file_path}')
+else:
+    # 定义文件路径，自行修改词条文件名
+    json_file_path = 'zh.json'
+
+missing_files = []
+
+# 读取JSON文件内容
+with open(json_file_path, 'r', encoding='utf-8') as json_file:
+    json_data = json.load(json_file)
+
+# 遍历JSON数据
+for file_path, replacements in json_data.items():
+    if not os.path.exists(file_path):
+        missing_files.append(file_path)
+        continue
+
+    # 读取原始文件内容
+    with open(file_path, 'r', encoding='utf-8') as file:
+        content = file.read()
+
+    # 替换非空值
+    for original, new_value in replacements.items():
+        if new_value:  # 如果值不为空
+            content = re.sub(rf'"{re.escape(original)}"', lambda m: f'"{new_value}"', content)
+
+    # 将修改后的内容写回文件
+    with open(file_path, 'w', encoding='utf-8') as file:
+        file.write(content)
+
+print('Successfully replaced strings in the original files')
+
+if missing_files:
+    print('The following files were not found:')
+    for missing_file in missing_files:
+        print(missing_file)
