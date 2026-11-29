@@ -18,7 +18,6 @@
  },
  "zed/crates/anthropic/src/anthropic.rs": {
   "Accept": "承認",
-  "lowercase": "小文字",
   "thinking": "思考中",
   "error": "エラー",
   "model": "モデル",
@@ -736,7 +735,6 @@
   "Providing a display map for a new editor is only intended for the minimap and might have unintended side effects otherwise!": "新しいエディターへの表示マップの提供はミニマップ専用であり、それ以外の用途では予期しない副作用が生じる可能性があります。",
   "Rename": "名前を変更",
   "LSP Edit": "LSP編集",
-  "Editor": "エディタ",
   "minimap": "ミニマップ",
   "full": "完全",
   "jupyter": "Jupyter",
@@ -1040,7 +1038,6 @@
   "cannot call save_as on an excerpt list": "抜粋リストに対して save_as を呼び出せません",
   "Open Markdown Preview": "Markdown プレビューを開く",
   "Open SVG Preview": "SVG プレビューを開く",
-  "Editor": "エディタ",
   "editors": "エディタ",
   "Failed to query editor state": "エディタの状態のクエリに失敗しました",
   "Unable to deserialize editor: No entry in database for item_id: {item_id} and workspace_id {workspace_id:?}": "エディタをデシリアライズできません: item_id: {item_id} および workspace_id {workspace_id:?} のエントリがデータベースにありません",
@@ -2048,7 +2045,6 @@
   "Medium": "中",
   "High": "高",
   "Extra High": "超高",
-  "lowercase": "小文字",
   "model": "モデル",
   "role": "ロール",
   "user": "ユーザー",
@@ -2087,7 +2083,6 @@
   "item": "項目"
  },
  "zed/crates/gpui/src/key_dispatch.rs": {
-  "Editor": "エディタ",
   "Terminal": "ターミナル",
   "Workspace": "ワークスペース",
   "custom": "カスタム"
@@ -2190,7 +2185,6 @@
  "zed/crates/language_models/src/provider/bedrock.rs": {
   "host": "ホスト",
   "default": "デフォルト",
-  "lowercase": "小文字",
   "building Mantle bearer token authorization header": "Mantle ベアラートークン認証ヘッダーを構築中",
   "invalid host header derived from Mantle request URI": "Mantle リクエスト URI から取得されたホストヘッダーが無効です",
   "building Mantle SigV4 signing params": "Mantle SigV4 署名パラメータを構築中",
@@ -2260,7 +2254,6 @@
   "content": "コンテンツ"
  },
  "zed/crates/language_models/src/provider/google.rs": {
-  "lowercase": "小文字",
   "name": "名前",
   "thinking": "思考中",
   "models": "モデル",
@@ -2327,7 +2320,6 @@
  },
  "zed/crates/ollama/src/ollama.rs": {
   "role": "ロール",
-  "lowercase": "小文字",
   "tools": "ツール",
   "thinking": "思考中",
   "Authorization": "認証",
@@ -2343,7 +2335,6 @@
   "Hello": "こんにちは"
  },
  "zed/crates/open_ai/src/open_ai.rs": {
-  "lowercase": "小文字",
   "user": "ユーザー",
   "assistant": "アシスタント",
   "system": "システム",
@@ -3555,8 +3546,7 @@
   "expected SomeFailedToLoad, got {other:?}": "SomeFailedToLoad が期待されましたが、取得結果: {other:?}",
   "missing UnbindTargetAction schema": "UnbindTargetAction スキーマが見つかりません",
   "Update succeeded": "更新に成功しました",
-  "Keystrokes valid": "有効なキーストローク",
-  "Editor": "エディタ"
+  "Keystrokes valid": "有効なキーストローク"
  },
  "zed/crates/settings/src/settings_file.rs": {
   "config": "設定",
@@ -3920,7 +3910,6 @@
   "Cursor shape for visual mode.": "ビジュアルモードでのカーソル形状。",
   "Custom Digraphs": "カスタムダイグラフ",
   "Custom digraph mappings for Vim mode.": "Vim モード用のカスタムダイグラフマッピング。",
-  "Editor": "エディタ",
   "File Types": "ファイルタイプ",
   "File Type Associations": "ファイルタイプの関連付け",
   "A mapping from languages to files and file extensions that should be treated as that language.": "言語と、その言語として扱うファイルおよびファイル拡張子とのマッピング。",
@@ -4698,7 +4687,6 @@
  "zed/crates/task/src/task_template.rs": {
   "regular": "通常",
   "main": "メイン",
-  "We want to clone the full_label to avoid borrowing it in the fold closure": "fold クロージャ内での借用を避けるため full_label をクローンします",
   "hashing task template": "タスクテンプレートをハッシュ化中",
   "hashing task variables": "タスク変数をハッシュ化中",
   "serializing the object": "オブジェクトをシリアル化中",
@@ -4806,7 +4794,6 @@
   "TypeScript task from file ": "ファイルからの TypeScript タスク "
  },
  "zed/crates/terminal/src/terminal.rs": {
-  "no escape codes here\\n": "ここにエスケープコードはありません\\n",
   "progress 10%\\rprogress 100%\\n": "進捗 10%\\n進捗 100%\\n",
   "expected extra storage on both cells": "両方のセルに追加ストレージが期待されました",
   "ResetTitle": "タイトルをリセット",
@@ -5132,7 +5119,6 @@
   "Select {}": "{} を選択"
  },
  "zed/crates/toolchain_selector/src/toolchain_selector.rs": {
-  "These tasks have to be kept alive to run to completion": "これらのタスクは完了まで維持する必要があります",
   "Could not find worktree": "ワークツリーが見つかりませんでした",
   "Select Toolchain Path": "ツールチェーンのパスを選択",
   "Failed to resolve toolchain": "ツールチェーンの解決に失敗しました",
@@ -5410,7 +5396,6 @@
  "zed/crates/workspace/src/workspace.rs": {
   "branch": "ブランチ",
   "separator": "区切り線",
-  "Toggle": "切り替え",
   "copy file permalink": "ファイルのパーマリンクをコピー",
   "open file permalink": "ファイルのパーマリンクを開く",
   "Failed to {action}: {err}": "{action} に失敗しました: {err}",
@@ -5470,7 +5455,6 @@
   "Right dock": "右ドック",
   "Bottom dock": "下部ドック",
   "parts": "パーツ",
-  "Editor": "エディタ",
   "empty project": "空のプロジェクト",
   "participant location was not provided": "参加者の位置情報が提供されませんでした",
   "Failed to load the database file.": "データベースファイルの読み込みに失敗しました。",
