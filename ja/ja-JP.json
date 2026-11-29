@@ -126,7 +126,6 @@
   "reuse": "再利用",
   "existing": "既存",
   "classic": "クラシック",
-  "`%LOCALAPPDATA%\\\\Zed`.": "`%LOCALAPPDATA%＼Zed`.",
   "Reopen in Dev Container": "開発コンテナで再度開く",
   "stripping directory prefix": "ディレクトリプレフィックスを削除中",
   "some": "一部",
@@ -201,7 +200,6 @@
   "connection error: {:?}": "接続エラー: {:?}",
   "invalid rpc url": "無効な RPC URL",
   "unexpected /rpc response status {}": "予期しない /rpc レスポンスステータス {}",
-  "Location": "場所",
   "missing location header in /rpc response": "/rpc レスポンスに location ヘッダーが見つかりません",
   "parsing collab rpc url {collab_url}": "Collab RPC URL {collab_url} を解析中",
   "invalid rpc url: {}": "無効な RPC URL: {}",
@@ -237,7 +235,6 @@
   "failed to validate credentials: boom: connection reset by peer": "認証情報の検証に失敗しました: boom: connection reset by peer"
  },
  "zed/crates/client/src/telemetry.rs": {
-  "^(global\\.json|Directory\\.Build\\.props|.*\\.(csproj|fsproj|vbproj|sln))$": "^(global＼.json|Directory＼.Build＼.props|.*＼.(csproj|fsproj|vbproj|sln))$",
   "avoid": "回避",
   "Version 15.6.1 (Build 24G90)": "バージョン 15.6.1 (ビルド 24G90)",
   "Version ": "バージョン ",
@@ -702,7 +699,6 @@
  },
  "zed/crates/editor/src/editor_tests.rs": {
   "Plain Text": "プレーンテキスト",
-  "replacement": "置換",
   "Go": "移動",
   "start": "開始",
   "close": "閉じる",
@@ -909,19 +905,14 @@
   "hover task": "ホバータスク",
   "buffer": "バッファ",
   "editor": "エディタ",
-  "target": "ターゲット",
   "cached link": "キャッシュされたリンク",
   "local": "ローカル",
   "LinkTitle](link\\\\ _file.txt)": "LinkTitle](link _file.txt)",
   "LinkTitle](link\\\\ _file.txt": "LinkTitle](link _file.txt",
-  "link\\\\ _file.txt": "link＼ _file.txt",
   "name": "名前",
   "filename": "ファイル名",
-  "ˇfile\\\\ -\\\\ name.txt": "ˇfile＼ -＼ name.txt",
   "\\\"fˇile.txt\\\"": "'fˇile.txt'",
   "ˇ\\\"file.txt\\\"": "ˇ”file.txt”",
-  "ˇ\\\"fi\\\\ le.txt\\\"": "ˇ”fi＼ le.txt”",
-  "ˇ'fi\\\\ le.txt'": "ˇ'fi＼ le.txt'",
   "ˇ\\\"常\\\"": "ˇ”常”",
   "Failed to find file path: {}": "ファイルパスが見つかりませんでした: {}",
   "Incorrect file path for input: {}": "入力のファイルパスが正しくありません: {}",
@@ -1142,7 +1133,6 @@
   "foo ˇ\\\"'`ˇ bar": "foo ˇ''`ˇ bar",
   "\\\"expected ˇresultˇ\\\"": "'expected ˇresultˇ'",
   "ˇ\\\"ˇword\\\"": "ˇ”ˇword”",
-  "ˇ\\\\\\\"ˇunexpected\\\\\\\"": "ˇ＼”ˇunexpected＼”",
   "{movement:?} failed for {marked_text:?}": "{marked_text:?} に対する {movement:?} に失敗しました",
   "Should not stop at inlays when looking for boundaries": "境界を検索する際にインレイで停止しないこと",
   "next_word_end should move past the fold: got {:?}, started at {:?}": "next_word_end は折りたたみを越えて移動する必要があります: 取得値 {:?}, 開始位置 {:?}",
@@ -1601,16 +1591,9 @@
   "staged\\n": "ステージ済み\\n",
   "staged": "ステージ済み",
   "delete": "削除",
-  "q\\0.": "q＼0.",
-  "\\xFF\\xFEH\\0e\\0l\\0l\\0o\\0\\n\\0": "＼xFF＼xFEH＼0e＼0l＼0l＼0o＼0＼n＼0",
-  "\\xFE\\xFF\\0H\\0e\\0l\\0l\\0o\\0\\n": "＼xFE＼xFF＼0H＼0e＼0l＼0l＼0o＼0＼n",
-  "\\xEF\\xBB\\xBFhello\\0": "＼xEF＼xBB＼xBFhello＼0",
-  "\\x89PNG\\r\\n\\x1a\\n": "＼x89PNG＼r＼n＼x1a＼n",
   "failed to create temporary repository": "一時リポジトリの作成に失敗しました",
-  "regular contents\\n": "通常の内容\\n",
   "failed to write regular file": "通常ファイルの書き込みに失敗しました",
   "failed to open repository": "リポジトリを開けませんでした",
-  "target": "ターゲット",
   "failed to write symlink target": "シンボリックリンクターゲットの書き込みに失敗しました",
   "failed to write symlink blob": "シンボリックリンクブロブの書き込みに失敗しました",
   "type change": "タイプ変更",
@@ -1620,11 +1603,9 @@
   "add submodule": "サブモジュールを追加",
   "failed to load commit that adds a gitlink": "gitlink を追加するコミットの読み込みに失敗しました",
   "gitlink should be present alongside the regular file": "gitlink は通常ファイルと並んで存在するはずです",
-  "Subproject commit 1111111111111111111111111111111111111111\\n": "サブプロジェクトのコミット 1111111111111111111111111111111111111111\\n",
   "update submodule": "サブモジュールを更新",
   "failed to load commit that updates a gitlink": "gitlink を更新するコミットの読み込みに失敗しました",
   "expected one updated gitlink": "更新された gitlink が1つ期待されました",
-  "Subproject commit 2222222222222222222222222222222222222222\\n": "サブプロジェクトのコミット 2222222222222222222222222222222222222222\\n",
   "remove submodule": "サブモジュールを削除",
   "failed to load commit that deletes a gitlink": "gitlink を削除するコミットの読み込みに失敗しました",
   "expected one deleted gitlink": "削除された gitlink が1つ期待されました",
@@ -1675,19 +1656,13 @@
   "three": "3",
   "Commit without verification": "検証なしでコミット",
   "--no-verify should skip pre-commit and commit-msg hooks": "--no-verify は pre-commit と commit-msg フックをスキップする必要があります",
-  "file1 committed contents": "file1 のコミット済み内容",
-  "file2 committed contents": "file2 のコミット済み内容",
-  "space file committed contents": "スペースファイルのコミット済み内容",
-  "file1 index contents": "file1 のインデックス内容",
   "file1 worktree contents": "file1 のワークツリー内容",
   "line one\\n": "1行目\\n",
   "First commit": "最初のコミット",
   "line one\\nline two\\n": "1行目\\n2行目\\n",
   "Second commit": "2 番目のコミット",
-  "line\\n": "行\\n",
   "content": "コンテンツ",
   "branch list should include HEAD": "ブランチ一覧に HEAD が含まれること",
-  "help: octal escapes are not supported, `\\0` is always null": "ヘルプ: 8進数エスケープはサポートされていません。`＼0` は常に null です",
   "generated protobuf": "生成された protobuf",
   "Add feature": "機能を追加"
  },
@@ -1699,8 +1674,7 @@
   "expected to find old_sha": "old_sha が見つかることが期待されました",
   "expected to find new_sha": "new_sha が見つかることが期待されました",
   "expected to find status": "status が見つかることが期待されました",
-  "not_a_number\\t5\\tfile.rs\\n10\\t5\\tvalid.rs\\n": "not_a_number\t5\tfile.rs\\n10\t5\tvalid.rs\\n",
-  "{code} conflicted.txt\\0": "{code} conflicted.txt＼0"
+  "not_a_number\\t5\\tfile.rs\\n10\\t5\\tvalid.rs\\n": "not_a_number\t5\tfile.rs\\n10\t5\tvalid.rs\\n"
  },
  "zed/crates/git_hosting_providers/src/providers/github.rs": {
   "failed to construct avatar URL": "アバター URL の構築に失敗しました",
@@ -2097,7 +2071,6 @@
  },
  "zed/crates/gpui/src/elements/div.rs": {
   "selected": "選択済み",
-  "target": "ターゲット",
   "message": "メッセージ",
   "Buffer Font Size": "バッファフォントサイズ",
   "Search": "検索"
@@ -2110,8 +2083,7 @@
   "previous": "前へ",
   "platform": "プラットフォーム",
   "Find": "検索",
-  "active": "アクティブ",
-  "replacement": "置換"
+  "active": "アクティブ"
  },
  "zed/crates/gpui/src/element.rs": {
   "item": "項目"
@@ -2128,7 +2100,6 @@
   "failed to parse HTML document": "HTML ドキュメントの解析に失敗しました"
  },
  "zed/crates/html_to_markdown/src/markdown_writer.rs": {
-  "^\\s*$": "^＼s*$",
   "Failed to create empty_line_regex": "empty_line_regexの作成に失敗しました"
  },
  "zed/crates/image_viewer/src/image_viewer.rs": {
@@ -2482,7 +2453,6 @@
   "other": "その他",
   "untitled": "無題",
   "ancestor deletion should succeed": "親の削除は成功する必要があります",
-  "replacement": "置換",
   "buffer should have a file": "バッファにファイルがあること",
   "buffer should retain its file": "バッファがファイルを保持していること",
   "expected the renamed file to remain selected, got {selected:?}": "名前変更されたファイルが選択されたままになることが期待されましたが、{selected:?} を取得しました",
@@ -2508,7 +2478,6 @@
   "opening the deleted file's row should scroll the editor to its excerpt": "削除されたファイルの行を開くとエディタがその抜粋へスクロールするべき",
   "path inside the worktree should resolve": "ワークツリー内のパスが解決されるべき",
   "external: new.txt": "外部: new.txt",
-  "not a directory anymore": "ディレクトリではなくなりました",
   "excluded buffer should have a file": "除外されたバッファにはファイルがあるべきです",
   "sanity check: a scan-excluded file has no worktree entry": "サニティチェック: スキャン除外ファイルにはワークツリーエントリが存在しないこと",
   "sanity check: a scan-excluded file is present on disk, got {:?}": "サニティチェック: スキャン除外ファイルがディスク上に存在すること、結果: {:?}",
@@ -3513,12 +3482,10 @@
   "Should not switch focus to editor if SelectAllMatches does not find any matches": "SelectAllMatchesで一致が見つからない場合はエディタにフォーカスを切り替えないこと",
   "Should not select anything new if there are no matches": "一致するものがない場合は新しく何も選択しないこと",
   "For no matches, there should be no active match index": "一致しない場合、アクティブな一致インデックスは存在しないはずです",
-  "edit\\\\(": "edit＼(",
   "Should select all `edit(` in the buffer, but got: {all_selections:?}": "バッファ内のすべての `edit(` が選択されるべきですが、取得された値: {all_selections:?}",
   "short": "短い",
   "cursor row {cursor_row:?} should be visible (scroll range {scroll_top}..{scroll_bottom})": "カーソル行 {cursor_row:?} は表示されるべきです (スクロール範囲 {scroll_top}..{scroll_bottom})",
   "expression": "式",
-  "a\\\\w+s": "a＼w+s",
   "things": "もの",
   "What a bad day!": "なんて悪い日だ！",
   "great": "素晴らしい",
@@ -4379,7 +4346,6 @@
   "Inline Git Blame": "インラインGit Blame",
   "Show relative or absolute dates inline and in the status bar.": "インラインおよびステータスバーに相対日付または絶対日付を表示する。",
   "Whether or not to show Git blame data for the currently focused line.": "現在フォーカスしている行のGit blameデータを表示するかどうか。",
-  "Location": "場所",
   "Where to render Git blame when it is enabled.": "Git blameが有効な場合に表示する位置。",
   "The delay after which the inline blame information is shown.": "インラインのblame情報が表示されるまでの遅延時間。",
   "Padding between the end of the source line and the start of the inline blame in columns.": "ソース行の末尾とインライン Blame の開始位置との間の余白（列数）。",
@@ -4694,10 +4660,7 @@
   "Should be able to parse choice with escape characters": "エスケープ文字を含む選択プレースホルダを解析できること",
   "three\\3": "three 3",
   "\\\"\\\\$schema\\\": $1": "'$schema': $1",
-  "\\\"$schema\\\": ": "'$schema': ",
-  "a\\\\b": "a＼b",
-  "one\\\\\\\\$1two": "one＼＼$1two",
-  "one\\\\two": "one＼two"
+  "\\\"$schema\\\": ": "'$schema': "
  },
  "zed/crates/snippets_ui/src/snippets_ui.rs": {
   "global": "グローバル",
@@ -4857,7 +4820,6 @@
   "<system defined shell>": "<システム定義のシェル>",
   "Working directory: {} Shell command: `{}`, IOError: {}": "作業ディレクトリ: {} シェルコマンド: `{}`、IOError: {}",
   "print $\\\"{INIT_COMMAND_STARTUP_MARKER_PREFIX}({marker_id}){INIT_COMMAND_STARTUP_MARKER_SUFFIX}\\\"": "print $'{INIT_COMMAND_STARTUP_MARKER_PREFIX}({marker_id}){INIT_COMMAND_STARTUP_MARKER_SUFFIX}'",
-  "printf '%s%s%s\\\\n' {INIT_COMMAND_STARTUP_MARKER_PREFIX} {marker_id} {INIT_COMMAND_STARTUP_MARKER_SUFFIX}": "printf '%s%s%s＼n' {INIT_COMMAND_STARTUP_MARKER_PREFIX} {marker_id} {INIT_COMMAND_STARTUP_MARKER_SUFFIX}",
   "failed to capture terminal child signal mask": "ターミナル子プロセスのシグナルマスクの取得に失敗しました",
   "Using {program} as shell": "シェルとして {program} を使用中",
   "clear": "クリア"
@@ -4974,10 +4936,8 @@
   "expected exactly one write to terminal": "ターミナルへの書き込みが1回だけ行われることが期待されました",
   "stale": "古い",
   "replace": "置換",
-  "provider output": "プロバイダー出力",
   "clipboard input": "クリップボード入力",
   "direct input": "直接入力",
-  "first line\\nsecond line\\n": "1行目\\n2行目\\n",
   "line {line}\\n": "{line}行目\\n",
   "shift-up should scroll terminal history in the normal screen": "通常画面では shift-up でターミナル履歴をスクロールするべき",
   "shift-up in the normal screen should not be forwarded to the shell": "通常画面での shift-up はシェルに転送されないべき",
@@ -4985,7 +4945,6 @@
   "AltGr-produced characters must not be sent as meta escape sequences": "AltGr で入力された文字をメタエスケープシーケンスとして送信してはいけません",
   "ctrl-alt-a without character input preference is still sent as meta ctrl-a": "文字入力設定なしの ctrl-alt-a は引き続き meta ctrl-a として送信されます",
   "frontend": "フロントエンド",
-  "line\\n": "行\\n",
   "Tab should show terminal title, not empty string; got: '{}'": "タブには空文字列ではなくターミナルのタイトルが表示されるべきですが、'{}' でした",
   "Tab should show terminal title, not whitespace; got: '{}'": "タブには空白ではなくターミナルのタイトルが表示されるべきですが、'{}' でした"
  },
@@ -5227,11 +5186,8 @@
   "fmt.Pˇrintln(\\\"Hello, World!\\\")": "fmt.Pˇrintln('Hello, World!')"
  },
  "zed/crates/vim/src/surrounds.rs": {
-  "c s \\\" '": "c s ＼” '",
-  "c s ' \\\"": "c s ' ＼”",
   "ˇ\\\"  str  \\\"": "ˇ”  str  ”",
   "I'm ˇ\\\"good\\\"": "I'm ˇ'good'",
-  "c s q \\\"": "c s q ＼”",
   "\\\"  ˇstr  \\\"": "'  ˇstr  '",
   "ˇ\\\"  a  \\\"": "ˇ”  a  ”",
   "\\\"  ˇa  \\\"": "'  ˇa  '"
@@ -5680,16 +5636,12 @@
   "child": "子",
   "removed": "削除済み",
   "replaced": "置換済み",
-  "new content": "新しいコンテンツ",
   "bare": "ベア",
   "[core]\\n\\trepositoryformatversion = 0\\n": "[core]\\n\trepositoryformatversion = 0\\n",
   "source": "ソース",
   "missing": "見つかりません",
-  "hello \\xff\\xfeA": "hello ＼xff＼xfeA",
   "invalid utf-8": "無効な UTF-8",
-  "hello \\xe2\\x82": "hello ＼xe2＼x82",
   "truncated at eof": "EOFで切り詰められました",
-  "plain \\x1b$B text": "プレーン x1b$B テキスト",
   "iso-2022 escape": "ISO-2022 エスケープ"
  },
  "zed/crates/worktree/src/worktree_settings.rs": {
