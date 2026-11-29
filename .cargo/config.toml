@@ -1,1 +1,4 @@
-W3RhcmdldC4iY2ZnKGFsbCgpKSJdCnJ1c3RmbGFncyA9IFtdCltwcm9maWxlLnJlbGVhc2VdCmRlYnVnID0gZmFsc2UK
+[target."cfg(all())"]
+rustflags = []
+[profile.release]
+debug = false
